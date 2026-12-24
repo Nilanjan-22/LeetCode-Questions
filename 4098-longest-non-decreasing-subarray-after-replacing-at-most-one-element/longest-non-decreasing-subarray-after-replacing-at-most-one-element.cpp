@@ -16,10 +16,6 @@ public:
 
         if(maxCnt==nums.size())return maxCnt;
         else maxCnt++;
-
-        for(auto it: vec){
-            cout<<it.first<<" "<<it.second<<" ";
-        }
         
         for(int i=0;i<vec.size()-1;i++){
             int last = vec[i].first;
