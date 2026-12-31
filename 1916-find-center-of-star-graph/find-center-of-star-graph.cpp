@@ -1,15 +1,7 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        map<int,int> nodeCnt;
-        for(int i=0;i<edges.size();i++){
-            nodeCnt[edges[i][0]]++;
-            nodeCnt[edges[i][1]]++;
-        }
-        
-        for(auto it: nodeCnt){
-            if(it.second==edges.size())return it.first;
-        }
-        return -1;
+        if(edges[0][0]==edges[1][0] || edges[0][0]==edges[1][1])return edges[0][0];
+        return edges[0][1];
     }
 };
